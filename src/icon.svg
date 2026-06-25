@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <rect width="180" height="180" rx="40" fill="#13161c"/>
+  <rect width="180" height="180" rx="40" fill="url(#g)" opacity="0.15"/>
+  <defs>
+    <radialGradient id="g" cx="0.5" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#d4a84a"/>
+      <stop offset="1" stop-color="#13161c"/>
+    </radialGradient>
+  </defs>
+  <!-- duck body -->
+  <ellipse cx="86" cy="108" rx="46" ry="34" fill="#f0c850"/>
+  <!-- head -->
+  <circle cx="116" cy="74" r="28" fill="#f0c850"/>
+  <!-- bill -->
+  <path d="M138 72 q22 4 22 12 q0 8 -22 10 q-8 -1 -8 -11 q0 -10 8 -11 z" fill="#e07a3c"/>
+  <!-- eye -->
+  <circle cx="122" cy="68" r="4.5" fill="#13161c"/>
+  <!-- wing -->
+  <path d="M70 100 q26 -10 44 4 q-18 18 -44 6 z" fill="#d4a84a"/>
+</svg>
